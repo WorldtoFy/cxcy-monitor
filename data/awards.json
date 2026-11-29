@@ -1,7 +1,20 @@
 {
- "generated_at": "2026-11-29T08:00:16",
+ "generated_at": "2026-11-29T14:00:23",
  "count": 40,
  "awards": [
+  {
+   "id": "eff661f7b3caa29f04d665d550e6f0bb",
+   "name": "2026年辽宁省大学生科普设计大赛（非医类健康科普赛道）获奖公示",
+   "time": "2026-11-29 13:07:13",
+   "competitionId": "587ff3bdfa04cabc414033be2b8928e8",
+   "page": "https://cxcy.upln.cn/competitionDetails?id=eff661f7b3caa29f04d665d550e6f0bb",
+   "files": [
+    {
+     "name": "2026年辽宁省大学生科普设计大赛（非医类健康科普赛道）获奖公示.pdf",
+     "size": 553040.0
+    }
+   ]
+  },
   {
    "id": "6e9bab334ef94af0aefef27e3f5e050f",
    "name": "辽宁省大学生动漫与媒体创意设计大赛获奖公示",
@@ -155,12 +168,7 @@
    "time": "2026-11-23 19:49:32",
    "competitionId": "2c3a7bc1cf3fe5a2d6034c2235a8a67a",
    "page": "https://cxcy.upln.cn/competitionDetails?id=2b64c5162cd2404783c373a68c2dc8f4",
-   "files": [
-    {
-     "name": "项目获奖公示.pdf",
-     "size": 582323.0
-    }
-   ]
+   "files": []
   },
   {
    "id": "8f150aa72036ddcdda8bb16107648b98",
@@ -376,14 +384,6 @@
    "time": "2026-11-05 10:00:00",
    "competitionId": "3d172f1f4734fb5c06322d0c34c35eb1",
    "page": "https://cxcy.upln.cn/competitionDetails?id=2d0c2f158061e624267bc69adb7bf175",
-   "files": []
-  },
-  {
-   "id": "b9b4f4b6bfe74598974f6783f03fdadb",
-   "name": "第一届辽宁省大学生数智财经大数据分析与应用大赛获奖公示",
-   "time": "2026-11-05 09:15:51",
-   "competitionId": "e60cce6f84d2d8df1a415e9e91c06163",
-   "page": "https://cxcy.upln.cn/competitionDetails?id=b9b4f4b6bfe74598974f6783f03fdadb",
    "files": []
   }
  ]
