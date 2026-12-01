@@ -1,7 +1,20 @@
 {
- "generated_at": "2026-12-01T08:00:21",
+ "generated_at": "2026-12-01T14:00:21",
  "count": 40,
  "awards": [
+  {
+   "id": "93f46d973eb84cb0b8bdad0224c541f0",
+   "name": "辽宁省iCAN创新创业大赛获奖公示",
+   "time": "2026-12-01 09:32:41",
+   "competitionId": "605db89c9122f3ae2b28210375b96ebd",
+   "page": "https://cxcy.upln.cn/competitionDetails?id=93f46d973eb84cb0b8bdad0224c541f0",
+   "files": [
+    {
+     "name": "项目获奖公示.pdf",
+     "size": 761442.0
+    }
+   ]
+  },
   {
    "id": "2c0d571e4418408e8fb0da42669d374b",
    "name": "辽宁省大学生智慧海洋科技创新大赛获奖公示",
@@ -155,12 +168,7 @@
    "time": "2026-11-24 09:34:03",
    "competitionId": "74ccba29834594af95511fbb685d512b",
    "page": "https://cxcy.upln.cn/competitionDetails?id=8659dcec9009493b8ddfb745e9320274",
-   "files": [
-    {
-     "name": "项目获奖公示.pdf",
-     "size": 776924.0
-    }
-   ]
+   "files": []
   },
   {
    "id": "1282523a0ca044b09849b2ed742e15f9",
@@ -376,14 +384,6 @@
    "time": "2026-11-05 20:25:04",
    "competitionId": "b81c23bea2a6a6570c7fb7888785aaec",
    "page": "https://cxcy.upln.cn/competitionDetails?id=c01e6bfe001c4f2ead0c0af11eb40209",
-   "files": []
-  },
-  {
-   "id": "995a3a0ffcfd4319b60c65ac4d3b956c",
-   "name": "辽宁省大学生移动应用开发大赛获奖公示",
-   "time": "2026-11-05 16:13:06",
-   "competitionId": "79a079fd1a0eece3de333abe837a5a71",
-   "page": "https://cxcy.upln.cn/competitionDetails?id=995a3a0ffcfd4319b60c65ac4d3b956c",
    "files": []
   }
  ]
