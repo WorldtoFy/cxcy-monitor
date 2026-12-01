@@ -1,7 +1,20 @@
 {
- "generated_at": "2026-12-01T20:00:18",
+ "generated_at": "2026-12-02T02:00:17",
  "count": 40,
  "awards": [
+  {
+   "id": "16717e26fffc4e0b844bc85568a3e44b",
+   "name": "“外教社杯”全国高校学生跨文化能力大赛（辽宁赛区）获奖公示",
+   "time": "2026-12-01 21:28:24",
+   "competitionId": "55592a234672f35bd251b530ea90e5c4",
+   "page": "https://cxcy.upln.cn/competitionDetails?id=16717e26fffc4e0b844bc85568a3e44b",
+   "files": [
+    {
+     "name": "项目获奖公示.pdf",
+     "size": 433933.0
+    }
+   ]
+  },
   {
    "id": "93f46d973eb84cb0b8bdad0224c541f0",
    "name": "辽宁省iCAN创新创业大赛获奖公示",
@@ -155,12 +168,7 @@
    "time": "2026-11-24 11:06:37",
    "competitionId": "8b4d898c72e6dfcc1d2c056e547f5e0c",
    "page": "https://cxcy.upln.cn/competitionDetails?id=f7ff52f28de74f518c314c059c0ff570",
-   "files": [
-    {
-     "name": "项目获奖公示.pdf",
-     "size": 361456.0
-    }
-   ]
+   "files": []
   },
   {
    "id": "8659dcec9009493b8ddfb745e9320274",
@@ -376,14 +384,6 @@
    "time": "2026-11-06 08:45:56",
    "competitionId": "46aefabedb24b2b03f9832d7d56bbf9b",
    "page": "https://cxcy.upln.cn/competitionDetails?id=dbbb9f09b577404f9a1c4dfcf06a72be",
-   "files": []
-  },
-  {
-   "id": "c01e6bfe001c4f2ead0c0af11eb40209",
-   "name": "第十二届CFCC智慧经济创新创业竞赛(辽宁赛区)获奖公示",
-   "time": "2026-11-05 20:25:04",
-   "competitionId": "b81c23bea2a6a6570c7fb7888785aaec",
-   "page": "https://cxcy.upln.cn/competitionDetails?id=c01e6bfe001c4f2ead0c0af11eb40209",
    "files": []
   }
  ]
