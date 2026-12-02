@@ -1,7 +1,33 @@
 {
- "generated_at": "2026-12-02T08:00:18",
+ "generated_at": "2026-12-02T14:00:21",
  "count": 40,
  "awards": [
+  {
+   "id": "2a264a9bdb22449ca73bc74c7c86fd29",
+   "name": "“科云杯”全国大学生财会职业能力大赛（辽宁赛区）获奖公示",
+   "time": "2026-12-02 09:34:56",
+   "competitionId": "4933841af352ddf9bf790aa275f2a253",
+   "page": "https://cxcy.upln.cn/competitionDetails?id=2a264a9bdb22449ca73bc74c7c86fd29",
+   "files": [
+    {
+     "name": "项目获奖公示.pdf",
+     "size": 159490.0
+    }
+   ]
+  },
+  {
+   "id": "8f39010c4229476e844e205d7a1c5bbb",
+   "name": "辽宁省大学生华为ICT大赛获奖公示",
+   "time": "2026-12-02 08:02:42",
+   "competitionId": "57a012b78e518bdd336ef944da580278",
+   "page": "https://cxcy.upln.cn/competitionDetails?id=8f39010c4229476e844e205d7a1c5bbb",
+   "files": [
+    {
+     "name": "项目获奖公示.pdf",
+     "size": 875318.0
+    }
+   ]
+  },
   {
    "id": "16717e26fffc4e0b844bc85568a3e44b",
    "name": "“外教社杯”全国高校学生跨文化能力大赛（辽宁赛区）获奖公示",
@@ -142,12 +168,7 @@
    "time": "2026-11-24 17:59:45",
    "competitionId": "f1c708200a0c74bfb79145a45f3920bc",
    "page": "https://cxcy.upln.cn/competitionDetails?id=a72890deb202411a965088e3a6a628e6",
-   "files": [
-    {
-     "name": "项目获奖公示.pdf",
-     "size": 681324.0
-    }
-   ]
+   "files": []
   },
   {
    "id": "4542751447e34dd7b354574eaddd7832",
@@ -155,12 +176,7 @@
    "time": "2026-11-24 14:34:06",
    "competitionId": "90d98393ff774d768df3dc281b766d83",
    "page": "https://cxcy.upln.cn/competitionDetails?id=4542751447e34dd7b354574eaddd7832",
-   "files": [
-    {
-     "name": "项目获奖公示.pdf",
-     "size": 944706.0
-    }
-   ]
+   "files": []
   },
   {
    "id": "f7ff52f28de74f518c314c059c0ff570",
@@ -368,22 +384,6 @@
    "time": "2026-11-09 10:08:12",
    "competitionId": "e555f8f8e053e28819bc53f031f08b64",
    "page": "https://cxcy.upln.cn/competitionDetails?id=21b77730ba2b478b9b106bbab87b251a",
-   "files": []
-  },
-  {
-   "id": "706110334a484f64868d2c042b40e773",
-   "name": "第五届辽宁省大学生高校舞蹈原创作品大赛获奖公示",
-   "time": "2026-11-06 17:27:58",
-   "competitionId": "717e9922685dd4db334087ef8c9bc1d3",
-   "page": "https://cxcy.upln.cn/competitionDetails?id=706110334a484f64868d2c042b40e773",
-   "files": []
-  },
-  {
-   "id": "dbbb9f09b577404f9a1c4dfcf06a72be",
-   "name": "第五届辽宁省大学生企业云服务开发者大赛获奖公示",
-   "time": "2026-11-06 08:45:56",
-   "competitionId": "46aefabedb24b2b03f9832d7d56bbf9b",
-   "page": "https://cxcy.upln.cn/competitionDetails?id=dbbb9f09b577404f9a1c4dfcf06a72be",
    "files": []
   }
  ]
