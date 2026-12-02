@@ -1,7 +1,20 @@
 {
- "generated_at": "2026-12-02T14:00:21",
+ "generated_at": "2026-12-02T20:00:20",
  "count": 40,
  "awards": [
+  {
+   "id": "3adf52b14a4d420c94678976993e9940",
+   "name": "第一届辽宁省大学生外语综合技能创新挑战赛获奖公示",
+   "time": "2026-12-02 14:05:56",
+   "competitionId": "178860d2256a6b34d3f2b4b5b9a9b2bd",
+   "page": "https://cxcy.upln.cn/competitionDetails?id=3adf52b14a4d420c94678976993e9940",
+   "files": [
+    {
+     "name": "项目获奖公示.pdf",
+     "size": 1151671.0
+    }
+   ]
+  },
   {
    "id": "2a264a9bdb22449ca73bc74c7c86fd29",
    "name": "“科云杯”全国大学生财会职业能力大赛（辽宁赛区）获奖公示",
@@ -155,12 +168,7 @@
    "time": "2026-11-25 00:49:07",
    "competitionId": "2d4419f7ae779a6616030ef1a9ed1e68",
    "page": "https://cxcy.upln.cn/competitionDetails?id=5fe938eba3a74ecc8e88d3188f2fed83",
-   "files": [
-    {
-     "name": "项目获奖公示.pdf",
-     "size": 635247.0
-    }
-   ]
+   "files": []
   },
   {
    "id": "a72890deb202411a965088e3a6a628e6",
@@ -376,14 +384,6 @@
    "time": "2026-11-09 12:41:02",
    "competitionId": "a1ede456da1517785dcbe737e749f61d",
    "page": "https://cxcy.upln.cn/competitionDetails?id=d8820fda5bb740b18f272268684f9f6e",
-   "files": []
-  },
-  {
-   "id": "21b77730ba2b478b9b106bbab87b251a",
-   "name": "辽宁省大学生数字营销创新大赛获奖公示",
-   "time": "2026-11-09 10:08:12",
-   "competitionId": "e555f8f8e053e28819bc53f031f08b64",
-   "page": "https://cxcy.upln.cn/competitionDetails?id=21b77730ba2b478b9b106bbab87b251a",
    "files": []
   }
  ]
