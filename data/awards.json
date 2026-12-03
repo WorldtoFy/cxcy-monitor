@@ -1,7 +1,20 @@
 {
- "generated_at": "2026-12-03T08:00:21",
+ "generated_at": "2026-12-03T14:00:21",
  "count": 40,
  "awards": [
+  {
+   "id": "79ea27d00af95749fdd5d0096214d71d",
+   "name": "2026年辽宁省大学生科普设计大赛 （微生物艺术创作科普实验赛道）获奖公示",
+   "time": "2026-12-03 10:26:10",
+   "competitionId": "587ff3bdfa04cabc414033be2b8928e8",
+   "page": "https://cxcy.upln.cn/competitionDetails?id=79ea27d00af95749fdd5d0096214d71d",
+   "files": [
+    {
+     "name": "2026年辽宁省大学生科普设计大赛 （微生物艺术创作科普实验赛道）获奖名单.pdf",
+     "size": 343169.0
+    }
+   ]
+  },
   {
    "id": "3adf52b14a4d420c94678976993e9940",
    "name": "第一届辽宁省大学生外语综合技能创新挑战赛获奖公示",
@@ -102,7 +115,7 @@
    "files": [
     {
      "name": "项目获奖公示.pdf",
-     "size": 1448309.0
+     "size": 1448316.0
     }
    ]
   },
@@ -155,12 +168,7 @@
    "time": "2026-11-25 10:38:05",
    "competitionId": "587ff3bdfa04cabc414033be2b8928e8",
    "page": "https://cxcy.upln.cn/competitionDetails?id=59f9edceead20189c3c56d137a0d6f5a",
-   "files": [
-    {
-     "name": "2026年辽宁省大学生科普设计大赛（“医志园”中医药科普手绘赛道）获奖公示.pdf",
-     "size": 464810.0
-    }
-   ]
+   "files": []
   },
   {
    "id": "5fe938eba3a74ecc8e88d3188f2fed83",
@@ -376,14 +384,6 @@
    "time": "2026-11-10 06:34:34",
    "competitionId": "f7f1ef3ac0541adafa6e6d3a9fdaa832",
    "page": "https://cxcy.upln.cn/competitionDetails?id=d1718478df8c4ccf958387f07c3344c1",
-   "files": []
-  },
-  {
-   "id": "d8820fda5bb740b18f272268684f9f6e",
-   "name": "辽宁省大学生计算机设计竞赛获奖公示",
-   "time": "2026-11-09 12:41:02",
-   "competitionId": "a1ede456da1517785dcbe737e749f61d",
-   "page": "https://cxcy.upln.cn/competitionDetails?id=d8820fda5bb740b18f272268684f9f6e",
    "files": []
   }
  ]
