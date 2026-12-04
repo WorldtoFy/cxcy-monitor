@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T20:00:11",
+ "generated_at": "2026-12-05T02:00:13",
  "count": 38,
  "comps": [
   {
@@ -710,6 +710,19 @@
    "url": "https://cxcy.upln.cn/match/details?comId=6c7e7677d6c19007ef0b79de1c989745"
   },
   {
+   "id": "687e1ada3286707973a54df04ebc65ea",
+   "name": "辽宁省大学生程序设计竞赛暨ICPC国际大学生程序设计竞赛（辽宁省赛）",
+   "host": "",
+   "synopsis": "辽宁省大学生程序设计竞赛暨ICPC国际大学生程序设计竞赛（辽宁省赛）",
+   "start": "2026-10-20 08:00:00",
+   "end": "2026-12-15 23:00:00",
+   "days_left": 10,
+   "attachments": 3,
+   "deadlines": [],
+   "detail": "详见附件",
+   "url": "https://cxcy.upln.cn/match/details?comId=687e1ada3286707973a54df04ebc65ea"
+  },
+  {
    "id": "75813c0ecbdcab04332e846588d9ee43",
    "name": "全国本科院校纳税风险管控案例大赛辽宁省分区赛",
    "host": "",
@@ -732,19 +745,6 @@
    "url": "https://cxcy.upln.cn/match/details?comId=75813c0ecbdcab04332e846588d9ee43"
   },
   {
-   "id": "687e1ada3286707973a54df04ebc65ea",
-   "name": "辽宁省大学生程序设计竞赛暨ICPC国际大学生程序设计竞赛（辽宁省赛）",
-   "host": "",
-   "synopsis": "辽宁省大学生程序设计竞赛暨ICPC国际大学生程序设计竞赛（辽宁省赛）",
-   "start": "2026-10-20 08:00:00",
-   "end": "2026-12-15 23:00:00",
-   "days_left": 11,
-   "attachments": 3,
-   "deadlines": [],
-   "detail": "详见附件",
-   "url": "https://cxcy.upln.cn/match/details?comId=687e1ada3286707973a54df04ebc65ea"
-  },
-  {
    "id": "2d83f46f170731c9c376a5e833abdbfe",
    "name": "第八届辽宁省大学生集成电路创新创业大赛",
    "host": "",
@@ -764,7 +764,7 @@
    "synopsis": "辽宁省高校大学生中华经典诵写讲大赛",
    "start": "2026-04-28 00:00:00",
    "end": "2026-12-31 23:59:59",
-   "days_left": 27,
+   "days_left": 26,
    "attachments": 5,
    "deadlines": [
     {
@@ -782,7 +782,7 @@
    "synopsis": "关于举办2026年辽宁省iCAN创新创业大赛暨第二十届iCAN大学生创新创业大赛辽宁赛区选拔赛的通知",
    "start": "2026-11-25 00:00:00",
    "end": "2026-12-31 23:59:59",
-   "days_left": 27,
+   "days_left": 26,
    "attachments": 0,
    "deadlines": [
     {
