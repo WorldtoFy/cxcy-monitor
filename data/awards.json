@@ -1,7 +1,20 @@
 {
- "generated_at": "2026-12-07T08:00:20",
+ "generated_at": "2026-12-07T14:00:19",
  "count": 40,
  "awards": [
+  {
+   "id": "f4e42c38ccd142c492f7a82b96db4fd8",
+   "name": "辽宁省大学生科普设计大赛获奖公示",
+   "time": "2026-12-07 10:12:04",
+   "competitionId": "587ff3bdfa04cabc414033be2b8928e8",
+   "page": "https://cxcy.upln.cn/competitionDetails?id=f4e42c38ccd142c492f7a82b96db4fd8",
+   "files": [
+    {
+     "name": "项目获奖公示.pdf",
+     "size": 961665.0
+    }
+   ]
+  },
   {
    "id": "79ea27d00af95749fdd5d0096214d71d",
    "name": "2026年辽宁省大学生科普设计大赛 （微生物艺术创作科普实验赛道）获奖公示",
@@ -155,12 +168,7 @@
    "time": "2026-11-26 19:58:36",
    "competitionId": "1eccc2d790c8df9094470e7f5595e1ea",
    "page": "https://cxcy.upln.cn/competitionDetails?id=6bbbc72283f34959a71da4b1087e8692",
-   "files": [
-    {
-     "name": "项目获奖公示.pdf",
-     "size": 484052.0
-    }
-   ]
+   "files": []
   },
   {
    "id": "59f9edceead20189c3c56d137a0d6f5a",
@@ -376,14 +384,6 @@
    "time": "2026-11-10 22:21:10",
    "competitionId": "fc995642fa15ec42aaf7dc839b8820a4",
    "page": "https://cxcy.upln.cn/competitionDetails?id=693a2feda4ec4559be280c6b6e866cc3",
-   "files": []
-  },
-  {
-   "id": "d1718478df8c4ccf958387f07c3344c1",
-   "name": "辽宁省大学生智慧电力运行控制创新竞赛获奖公示",
-   "time": "2026-11-10 06:34:34",
-   "competitionId": "f7f1ef3ac0541adafa6e6d3a9fdaa832",
-   "page": "https://cxcy.upln.cn/competitionDetails?id=d1718478df8c4ccf958387f07c3344c1",
    "files": []
   }
  ]
