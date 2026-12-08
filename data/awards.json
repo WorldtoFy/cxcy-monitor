@@ -1,7 +1,20 @@
 {
- "generated_at": "2026-12-08T14:00:23",
+ "generated_at": "2026-12-08T20:00:16",
  "count": 40,
  "awards": [
+  {
+   "id": "c23a85eb70194cebb498a83367e5c427",
+   "name": "全国本科院校纳税风险管控案例大赛辽宁省分区赛获奖公示",
+   "time": "2026-12-08 14:53:42",
+   "competitionId": "75813c0ecbdcab04332e846588d9ee43",
+   "page": "https://cxcy.upln.cn/competitionDetails?id=c23a85eb70194cebb498a83367e5c427",
+   "files": [
+    {
+     "name": "优秀作品奖获奖公示表.xls",
+     "size": 11776.0
+    }
+   ]
+  },
   {
    "id": "f4e42c38ccd142c492f7a82b96db4fd8",
    "name": "辽宁省大学生科普设计大赛获奖公示",
@@ -155,12 +168,7 @@
    "time": "2026-11-27 19:02:51",
    "competitionId": "ad8edd0080308d2d311b154dce56faf0",
    "page": "https://cxcy.upln.cn/competitionDetails?id=6a2fa3f4bff34fe9ad9a654a12e7a4bf",
-   "files": [
-    {
-     "name": "项目获奖公示.pdf",
-     "size": 330715.0
-    }
-   ]
+   "files": []
   },
   {
    "id": "6bbbc72283f34959a71da4b1087e8692",
@@ -304,14 +312,6 @@
    "time": "2026-11-16 18:46:22",
    "competitionId": "1c464bc76540517541a4cf7fa923cbe2",
    "page": "https://cxcy.upln.cn/competitionDetails?id=5ffde21a237c41438ea24dcd36b3477c",
-   "files": []
-  },
-  {
-   "id": "c23a85eb70194cebb498a83367e5c427",
-   "name": "全国本科院校纳税风险管控案例大赛辽宁省分区赛获奖公示",
-   "time": "2026-11-16 15:23:05",
-   "competitionId": "75813c0ecbdcab04332e846588d9ee43",
-   "page": "https://cxcy.upln.cn/competitionDetails?id=c23a85eb70194cebb498a83367e5c427",
    "files": []
   },
   {
