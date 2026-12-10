@@ -1,7 +1,20 @@
 {
- "generated_at": "2026-12-10T14:00:19",
+ "generated_at": "2026-12-10T20:00:20",
  "count": 40,
  "awards": [
+  {
+   "id": "8c75c3f76e80484e97bdcca3496be972",
+   "name": "辽宁省大学生程序设计竞赛暨ICPC国际大学生程序设计竞赛（辽宁省赛）获奖公示",
+   "time": "2026-12-10 16:39:08",
+   "competitionId": "687e1ada3286707973a54df04ebc65ea",
+   "page": "https://cxcy.upln.cn/competitionDetails?id=8c75c3f76e80484e97bdcca3496be972",
+   "files": [
+    {
+     "name": "项目获奖公示.pdf",
+     "size": 183316.0
+    }
+   ]
+  },
   {
    "id": "c23a85eb70194cebb498a83367e5c427",
    "name": "全国本科院校纳税风险管控案例大赛辽宁省分区赛获奖公示",
@@ -151,16 +164,7 @@
    "time": "2026-11-28 10:13:24",
    "competitionId": "6c7e7677d6c19007ef0b79de1c989745",
    "page": "https://cxcy.upln.cn/competitionDetails?id=3d98436a828f2c7fa79ec368fb633c83",
-   "files": [
-    {
-     "name": "2026年辽宁省管理决策模拟大赛大学生领导力潜质提升赛道研究生团队获奖名单.pdf",
-     "size": 185525.0
-    },
-    {
-     "name": "2026年辽宁省管理决策模拟大赛大学生领导力潜质提升赛道本科生团队获奖名单.pdf",
-     "size": 286370.0
-    }
-   ]
+   "files": []
   },
   {
    "id": "6a2fa3f4bff34fe9ad9a654a12e7a4bf",
@@ -376,14 +380,6 @@
    "time": "2026-11-11 09:06:41",
    "competitionId": "69dfc59e7d55dcbf7083bcbbed7fc9fb",
    "page": "https://cxcy.upln.cn/competitionDetails?id=6076926d3aa34a059761507a1c5a7388",
-   "files": []
-  },
-  {
-   "id": "693a2feda4ec4559be280c6b6e866cc3",
-   "name": "2026年辽宁省“中软国际-卓越杯”AI挑战赛获奖公示",
-   "time": "2026-11-10 22:21:10",
-   "competitionId": "fc995642fa15ec42aaf7dc839b8820a4",
-   "page": "https://cxcy.upln.cn/competitionDetails?id=693a2feda4ec4559be280c6b6e866cc3",
    "files": []
   }
  ]
