@@ -1,7 +1,20 @@
 {
- "generated_at": "2026-12-11T08:00:19",
+ "generated_at": "2026-12-11T14:00:19",
  "count": 40,
  "awards": [
+  {
+   "id": "1eaa9d9092914a078747ab7ce5f7cb94",
+   "name": "辽宁省大学生管理决策模拟大赛获奖公示",
+   "time": "2026-12-11 13:17:39",
+   "competitionId": "6c7e7677d6c19007ef0b79de1c989745",
+   "page": "https://cxcy.upln.cn/competitionDetails?id=1eaa9d9092914a078747ab7ce5f7cb94",
+   "files": [
+    {
+     "name": "项目获奖公示.pdf",
+     "size": 772274.0
+    }
+   ]
+  },
   {
    "id": "8c75c3f76e80484e97bdcca3496be972",
    "name": "辽宁省大学生程序设计竞赛暨ICPC国际大学生程序设计竞赛（辽宁省赛）获奖公示",
@@ -151,12 +164,7 @@
    "time": "2026-11-28 17:11:09",
    "competitionId": "848403e0227b346410b3414a194796bf",
    "page": "https://cxcy.upln.cn/competitionDetails?id=6e9bab334ef94af0aefef27e3f5e050f",
-   "files": [
-    {
-     "name": "项目获奖公示.pdf",
-     "size": 1447639.0
-    }
-   ]
+   "files": []
   },
   {
    "id": "3d98436a828f2c7fa79ec368fb633c83",
@@ -372,14 +380,6 @@
    "time": "2026-11-11 16:05:53",
    "competitionId": "898076f07ee460e58bf5ca494d14de26",
    "page": "https://cxcy.upln.cn/competitionDetails?id=6b2b8659a74947d3b2acfa832db40cc0",
-   "files": []
-  },
-  {
-   "id": "6076926d3aa34a059761507a1c5a7388",
-   "name": "第五届辽宁省大学生“瑰宝传承”戏曲文化创新创意大赛获奖公示",
-   "time": "2026-11-11 09:06:41",
-   "competitionId": "69dfc59e7d55dcbf7083bcbbed7fc9fb",
-   "page": "https://cxcy.upln.cn/competitionDetails?id=6076926d3aa34a059761507a1c5a7388",
    "files": []
   }
  ]
