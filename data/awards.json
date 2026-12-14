@@ -1,7 +1,20 @@
 {
- "generated_at": "2026-12-14T08:00:19",
+ "generated_at": "2026-12-14T14:00:22",
  "count": 40,
  "awards": [
+  {
+   "id": "21f60bec9d744219a8dd038821bfd444",
+   "name": "TI杯全国大学生电子设计竞赛（辽宁赛区）获奖公示",
+   "time": "2026-12-14 08:50:11",
+   "competitionId": "d2c58e0329247e772e2802bf980246cb",
+   "page": "https://cxcy.upln.cn/competitionDetails?id=21f60bec9d744219a8dd038821bfd444",
+   "files": [
+    {
+     "name": "项目获奖公示.pdf",
+     "size": 237665.0
+    }
+   ]
+  },
   {
    "id": "1eaa9d9092914a078747ab7ce5f7cb94",
    "name": "辽宁省大学生管理决策模拟大赛获奖公示",
@@ -151,12 +164,7 @@
    "time": "2026-11-29 13:07:13",
    "competitionId": "587ff3bdfa04cabc414033be2b8928e8",
    "page": "https://cxcy.upln.cn/competitionDetails?id=eff661f7b3caa29f04d665d550e6f0bb",
-   "files": [
-    {
-     "name": "2026年辽宁省大学生科普设计大赛（非医类健康科普赛道）获奖公示.pdf",
-     "size": 553040.0
-    }
-   ]
+   "files": []
   },
   {
    "id": "6e9bab334ef94af0aefef27e3f5e050f",
@@ -372,14 +380,6 @@
    "time": "2026-11-11 16:37:48",
    "competitionId": "4912c9285ef4974c337cb34fe9069d21",
    "page": "https://cxcy.upln.cn/competitionDetails?id=a7eff96ce14643239bd2c2bbc379ae80",
-   "files": []
-  },
-  {
-   "id": "6b2b8659a74947d3b2acfa832db40cc0",
-   "name": "关于公布第十三届辽宁省大学生创新年会获奖项目名单的通知",
-   "time": "2026-11-11 16:05:53",
-   "competitionId": "898076f07ee460e58bf5ca494d14de26",
-   "page": "https://cxcy.upln.cn/competitionDetails?id=6b2b8659a74947d3b2acfa832db40cc0",
    "files": []
   }
  ]
