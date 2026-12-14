@@ -1,7 +1,33 @@
 {
- "generated_at": "2026-12-14T14:00:22",
+ "generated_at": "2026-12-14T20:00:23",
  "count": 40,
  "awards": [
+  {
+   "id": "f6afa3e2ed4a435e99e0bdcfec651d55",
+   "name": "“辽宁故事”杯农特产品包装创新创意大赛获奖公示",
+   "time": "2026-12-14 14:36:41",
+   "competitionId": "35c88b9b0213eda1fde11461e63e6275",
+   "page": "https://cxcy.upln.cn/competitionDetails?id=f6afa3e2ed4a435e99e0bdcfec651d55",
+   "files": [
+    {
+     "name": "项目获奖公示.pdf",
+     "size": 786021.0
+    }
+   ]
+  },
+  {
+   "id": "eaa5d04f5e9a4cbd8794abe5f0158e9a",
+   "name": "辽宁省大学生建筑创新设计竞赛暨东北三省适老化建筑设计竞赛获奖公示",
+   "time": "2026-12-14 14:16:27",
+   "competitionId": "2346a8d357d82df70f675325717b0648",
+   "page": "https://cxcy.upln.cn/competitionDetails?id=eaa5d04f5e9a4cbd8794abe5f0158e9a",
+   "files": [
+    {
+     "name": "项目获奖公示.pdf",
+     "size": 533157.0
+    }
+   ]
+  },
   {
    "id": "21f60bec9d744219a8dd038821bfd444",
    "name": "TI杯全国大学生电子设计竞赛（辽宁赛区）获奖公示",
@@ -138,12 +164,7 @@
    "time": "2026-12-01 09:32:41",
    "competitionId": "605db89c9122f3ae2b28210375b96ebd",
    "page": "https://cxcy.upln.cn/competitionDetails?id=93f46d973eb84cb0b8bdad0224c541f0",
-   "files": [
-    {
-     "name": "项目获奖公示.pdf",
-     "size": 761442.0
-    }
-   ]
+   "files": []
   },
   {
    "id": "2c0d571e4418408e8fb0da42669d374b",
@@ -151,12 +172,7 @@
    "time": "2026-11-30 21:59:33",
    "competitionId": "b0fdddcd8c64bcb693a13ca8522ea951",
    "page": "https://cxcy.upln.cn/competitionDetails?id=2c0d571e4418408e8fb0da42669d374b",
-   "files": [
-    {
-     "name": "项目获奖公示.pdf",
-     "size": 664628.0
-    }
-   ]
+   "files": []
   },
   {
    "id": "eff661f7b3caa29f04d665d550e6f0bb",
@@ -364,22 +380,6 @@
    "time": "2026-11-13 14:28:04",
    "competitionId": "3d172f1f4734fb5c06322d0c34c35eb1",
    "page": "https://cxcy.upln.cn/competitionDetails?id=50f08dd56e0541a8a69822bd95116367",
-   "files": []
-  },
-  {
-   "id": "26b045f3ecc84509d559b7e0e6fae7f7",
-   "name": "2026年辽宁省大学生工程实践与创新能力大赛暨2027年第十届中国大学生工程实践与创新能力大赛选拔赛获奖名单",
-   "time": "2026-11-11 18:00:00",
-   "competitionId": "a4e9b87af8a49d5b6866ddc7f214ecdd",
-   "page": "https://cxcy.upln.cn/competitionDetails?id=26b045f3ecc84509d559b7e0e6fae7f7",
-   "files": []
-  },
-  {
-   "id": "a7eff96ce14643239bd2c2bbc379ae80",
-   "name": "第七届辽宁省大学生农业经济建模大赛获奖公示",
-   "time": "2026-11-11 16:37:48",
-   "competitionId": "4912c9285ef4974c337cb34fe9069d21",
-   "page": "https://cxcy.upln.cn/competitionDetails?id=a7eff96ce14643239bd2c2bbc379ae80",
    "files": []
   }
  ]
