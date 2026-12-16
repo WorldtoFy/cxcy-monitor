@@ -1,7 +1,20 @@
 {
- "generated_at": "2026-12-16T14:00:21",
+ "generated_at": "2026-12-16T20:00:22",
  "count": 40,
  "awards": [
+  {
+   "id": "cc47b331baf0403c5dffea1ce5ecfc9c",
+   "name": "2026年辽宁省普通高等学校大学生国潮文化设计应用比赛获奖结果及获奖证书电子版下载通知",
+   "time": "2026-12-16 16:32:13",
+   "competitionId": "2d4419f7ae779a6616030ef1a9ed1e68",
+   "page": "https://cxcy.upln.cn/competitionDetails?id=cc47b331baf0403c5dffea1ce5ecfc9c",
+   "files": [
+    {
+     "name": "项目获奖公示.pdf",
+     "size": 635247.0
+    }
+   ]
+  },
   {
    "id": "f6afa3e2ed4a435e99e0bdcfec651d55",
    "name": "“辽宁故事”杯农特产品包装创新创意大赛获奖公示",
@@ -151,12 +164,7 @@
    "time": "2026-12-01 21:28:24",
    "competitionId": "55592a234672f35bd251b530ea90e5c4",
    "page": "https://cxcy.upln.cn/competitionDetails?id=16717e26fffc4e0b844bc85568a3e44b",
-   "files": [
-    {
-     "name": "项目获奖公示.pdf",
-     "size": 433933.0
-    }
-   ]
+   "files": []
   },
   {
    "id": "93f46d973eb84cb0b8bdad0224c541f0",
@@ -372,14 +380,6 @@
    "time": "2026-11-13 19:12:35",
    "competitionId": "bf828c9505b39d518917714c0c6044f2",
    "page": "https://cxcy.upln.cn/competitionDetails?id=53daca5377404de3985d83082e6e8a11",
-   "files": []
-  },
-  {
-   "id": "50f08dd56e0541a8a69822bd95116367",
-   "name": "辽宁省高校大学生中华经典诵写讲大赛获奖公示",
-   "time": "2026-11-13 14:28:04",
-   "competitionId": "3d172f1f4734fb5c06322d0c34c35eb1",
-   "page": "https://cxcy.upln.cn/competitionDetails?id=50f08dd56e0541a8a69822bd95116367",
    "files": []
   }
  ]
