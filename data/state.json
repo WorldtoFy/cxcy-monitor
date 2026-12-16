@@ -2553,7 +2553,7 @@
   },
   "3d172f1f4734fb5c06322d0c34c35eb1": {
    "attachments": 5,
-   "days_left": 15,
+   "days_left": 14,
    "deadlines": [
     {
      "first_date": "2026-05-01",
@@ -2564,7 +2564,7 @@
    "end": "2026-12-31 23:59:59",
    "first_seen": "2026-10-09T21:38:46",
    "host": "",
-   "last_seen": "2026-12-16T20:00:11",
+   "last_seen": "2026-12-17T02:00:07",
    "name": "辽宁省高校大学生中华经典诵写讲大赛",
    "reminded": [
     "7"
@@ -2768,7 +2768,7 @@
   },
   "605db89c9122f3ae2b28210375b96ebd": {
    "attachments": 0,
-   "days_left": 15,
+   "days_left": 14,
    "deadlines": [
     {
      "first_date": "2026-08-31",
@@ -2783,7 +2783,7 @@
    "end": "2026-12-31 23:59:59",
    "first_seen": "2026-10-09T21:38:46",
    "host": "",
-   "last_seen": "2026-12-16T20:00:11",
+   "last_seen": "2026-12-17T02:00:07",
    "name": "辽宁省iCAN创新创业大赛",
    "reminded": [
     "1",
@@ -3275,14 +3275,6 @@
  "runs": [
   {
    "alerted": 0,
-   "at": "2026-12-06T08:00:09",
-   "awards": 0,
-   "new": 0,
-   "seed": false,
-   "total": 3
-  },
-  {
-   "alerted": 0,
    "at": "2026-12-06T14:00:12",
    "awards": 0,
    "new": 0,
@@ -3592,6 +3584,14 @@
    "new": 0,
    "seed": false,
    "total": 3
+  },
+  {
+   "alerted": 0,
+   "at": "2026-12-17T02:00:08",
+   "awards": 0,
+   "new": 0,
+   "seed": false,
+   "total": 2
   }
  ],
  "version": 1
