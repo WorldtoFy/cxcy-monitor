@@ -1,7 +1,20 @@
 {
- "generated_at": "2026-12-18T14:00:19",
+ "generated_at": "2026-12-18T20:00:18",
  "count": 40,
  "awards": [
+  {
+   "id": "325085cadaea44cab0faaab7a51cef45",
+   "name": "全国高等院校数智化企业经营沙盘大赛(辽宁赛区)获奖公示",
+   "time": "2026-12-18 15:50:48",
+   "competitionId": "ca079358750c7ad56824b59f21f67482",
+   "page": "https://cxcy.upln.cn/competitionDetails?id=325085cadaea44cab0faaab7a51cef45",
+   "files": [
+    {
+     "name": "项目获奖公示.pdf",
+     "size": 186040.0
+    }
+   ]
+  },
   {
    "id": "f70151914262632035fcc0805b0842e8",
    "name": "2026第18届全国大学生广告艺术大赛（辽宁赛区）获奖证书公示",
@@ -151,12 +164,7 @@
    "time": "2026-12-02 09:34:56",
    "competitionId": "4933841af352ddf9bf790aa275f2a253",
    "page": "https://cxcy.upln.cn/competitionDetails?id=2a264a9bdb22449ca73bc74c7c86fd29",
-   "files": [
-    {
-     "name": "项目获奖公示.pdf",
-     "size": 159490.0
-    }
-   ]
+   "files": []
   },
   {
    "id": "8f39010c4229476e844e205d7a1c5bbb",
@@ -372,14 +380,6 @@
    "time": "2026-11-16 09:47:21",
    "competitionId": "6c7e7677d6c19007ef0b79de1c989745",
    "page": "https://cxcy.upln.cn/competitionDetails?id=3168c4cc8c9b2c04a4e27a8db6352501",
-   "files": []
-  },
-  {
-   "id": "04a92a961aeed316dada57df18a56e93",
-   "name": "2026年辽宁省大学生工程实践与创新能力大赛暨2027年第十届中国大学生工程实践与创新能力大赛选拔赛飞行器设计仿真及智能网联汽车赛项获奖名单",
-   "time": "2026-11-15 11:00:00",
-   "competitionId": "a4e9b87af8a49d5b6866ddc7f214ecdd",
-   "page": "https://cxcy.upln.cn/competitionDetails?id=04a92a961aeed316dada57df18a56e93",
    "files": []
   }
  ]
