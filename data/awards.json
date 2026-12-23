@@ -1,7 +1,36 @@
 {
- "generated_at": "2026-12-23T14:00:18",
+ "generated_at": "2026-12-23T20:00:18",
  "count": 40,
  "awards": [
+  {
+   "id": "bb5c6271999fc2cd3e79ab070e98a9db",
+   "name": "关于中国国际大学生创新大赛（2026）辽宁赛区获奖名单的公示",
+   "time": "2026-12-23 15:44:32",
+   "competitionId": "6104168e1f726a6963f3bafaae4c6bfd",
+   "page": "https://cxcy.upln.cn/competitionDetails?id=bb5c6271999fc2cd3e79ab070e98a9db",
+   "files": [
+    {
+     "name": "附件1：中国国际大学生创新大赛（2026）辽宁赛区高教主赛道拟获奖名单.pdf",
+     "size": 814931.0
+    },
+    {
+     "name": "附件2：中国国际大学生创新大赛（2026）辽宁赛区青年红色筑梦之旅赛道拟获奖名单.pdf",
+     "size": 489163.0
+    },
+    {
+     "name": "附件3：中国国际大学生创新大赛（2026）辽宁赛区产业赛道拟获奖名单.pdf",
+     "size": 301166.0
+    },
+    {
+     "name": "附件4：中国国际大学生创新大赛（2026）辽宁赛区国际交流项目赛道拟获奖名单.pdf",
+     "size": 152296.0
+    },
+    {
+     "name": "附件5：中国国际大学生创新大赛（2026）辽宁赛区职教赛道拟获奖名单.pdf",
+     "size": 597526.0
+    }
+   ]
+  },
   {
    "id": "325085cadaea44cab0faaab7a51cef45",
    "name": "全国高等院校数智化企业经营沙盘大赛(辽宁赛区)获奖公示",
@@ -151,12 +180,7 @@
    "time": "2026-12-02 14:05:56",
    "competitionId": "178860d2256a6b34d3f2b4b5b9a9b2bd",
    "page": "https://cxcy.upln.cn/competitionDetails?id=3adf52b14a4d420c94678976993e9940",
-   "files": [
-    {
-     "name": "项目获奖公示.pdf",
-     "size": 1151550.0
-    }
-   ]
+   "files": []
   },
   {
    "id": "2a264a9bdb22449ca73bc74c7c86fd29",
@@ -372,14 +396,6 @@
    "time": "2026-11-16 18:46:22",
    "competitionId": "1c464bc76540517541a4cf7fa923cbe2",
    "page": "https://cxcy.upln.cn/competitionDetails?id=5ffde21a237c41438ea24dcd36b3477c",
-   "files": []
-  },
-  {
-   "id": "3168c4cc8c9b2c04a4e27a8db6352501",
-   "name": "2026年辽宁省大学生管理决策模拟大赛-人力资源管理综合能力竞赛获奖公示",
-   "time": "2026-11-16 09:47:21",
-   "competitionId": "6c7e7677d6c19007ef0b79de1c989745",
-   "page": "https://cxcy.upln.cn/competitionDetails?id=3168c4cc8c9b2c04a4e27a8db6352501",
    "files": []
   }
  ]
