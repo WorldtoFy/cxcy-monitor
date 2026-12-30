@@ -1,7 +1,20 @@
 {
- "generated_at": "2026-12-30T14:00:16",
+ "generated_at": "2026-12-30T20:00:15",
  "count": 40,
  "awards": [
+  {
+   "id": "a7ec53fc26944355a712141af96796a3",
+   "name": "全国大学生广告艺术大赛（辽宁赛区）获奖公示",
+   "time": "2026-12-30 14:18:11",
+   "competitionId": "7eb50f75710051c1dd9447dddf3bcede",
+   "page": "https://cxcy.upln.cn/competitionDetails?id=a7ec53fc26944355a712141af96796a3",
+   "files": [
+    {
+     "name": "项目获奖公示.pdf",
+     "size": 1603657.0
+    }
+   ]
+  },
   {
    "id": "bb5c6271999fc2cd3e79ab070e98a9db",
    "name": "关于中国国际大学生创新大赛（2026）辽宁赛区获奖名单的公示",
@@ -167,12 +180,7 @@
    "time": "2026-12-03 10:26:10",
    "competitionId": "587ff3bdfa04cabc414033be2b8928e8",
    "page": "https://cxcy.upln.cn/competitionDetails?id=79ea27d00af95749fdd5d0096214d71d",
-   "files": [
-    {
-     "name": "2026年辽宁省大学生科普设计大赛 （微生物艺术创作科普实验赛道）获奖名单.pdf",
-     "size": 343169.0
-    }
-   ]
+   "files": []
   },
   {
    "id": "3adf52b14a4d420c94678976993e9940",
@@ -388,14 +396,6 @@
    "time": "2026-11-17 08:10:36",
    "competitionId": "8f0d635117e4e0a2ea010810f7fee78d",
    "page": "https://cxcy.upln.cn/competitionDetails?id=39c0effdbc1b49149a1cbd6820b787c4",
-   "files": []
-  },
-  {
-   "id": "5ffde21a237c41438ea24dcd36b3477c",
-   "name": "辽宁省大学生材料焊接与铸造工艺设计大赛获奖公示",
-   "time": "2026-11-16 18:46:22",
-   "competitionId": "1c464bc76540517541a4cf7fa923cbe2",
-   "page": "https://cxcy.upln.cn/competitionDetails?id=5ffde21a237c41438ea24dcd36b3477c",
    "files": []
   }
  ]
