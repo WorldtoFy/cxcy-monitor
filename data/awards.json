@@ -1,7 +1,20 @@
 {
- "generated_at": "2026-12-31T08:00:18",
+ "generated_at": "2026-12-31T14:00:19",
  "count": 40,
  "awards": [
+  {
+   "id": "14e84512183746e987632b88a43b6257",
+   "name": "中国大学生材料热处理创新创业大赛(辽宁赛区)获奖公示",
+   "time": "2026-12-31 13:33:57",
+   "competitionId": "cd2f40be9f79165b2a0b230a64304891",
+   "page": "https://cxcy.upln.cn/competitionDetails?id=14e84512183746e987632b88a43b6257",
+   "files": [
+    {
+     "name": "项目获奖公示.pdf",
+     "size": 451186.0
+    }
+   ]
+  },
   {
    "id": "a7ec53fc26944355a712141af96796a3",
    "name": "全国大学生广告艺术大赛（辽宁赛区）获奖公示",
@@ -167,12 +180,7 @@
    "time": "2026-12-07 10:12:04",
    "competitionId": "587ff3bdfa04cabc414033be2b8928e8",
    "page": "https://cxcy.upln.cn/competitionDetails?id=f4e42c38ccd142c492f7a82b96db4fd8",
-   "files": [
-    {
-     "name": "项目获奖公示.pdf",
-     "size": 961665.0
-    }
-   ]
+   "files": []
   },
   {
    "id": "79ea27d00af95749fdd5d0096214d71d",
@@ -388,14 +396,6 @@
    "time": "2026-11-17 17:01:35",
    "competitionId": "55592a234672f35bd251b530ea90e5c4",
    "page": "https://cxcy.upln.cn/competitionDetails?id=96dd179d154dfeac83baf2ed59a956c6",
-   "files": []
-  },
-  {
-   "id": "39c0effdbc1b49149a1cbd6820b787c4",
-   "name": "辽宁省大学生大数据应用与分析大赛获奖公示",
-   "time": "2026-11-17 08:10:36",
-   "competitionId": "8f0d635117e4e0a2ea010810f7fee78d",
-   "page": "https://cxcy.upln.cn/competitionDetails?id=39c0effdbc1b49149a1cbd6820b787c4",
    "files": []
   }
  ]
